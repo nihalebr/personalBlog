@@ -3,7 +3,7 @@ import type { Site, SocialObjects } from "./types";
 export const SITE: Site = {
   website: "https://nihalebr.dev",
   author: "Ebrahim Nihal",
-  desc: "Ebrahim Nihal's Personal Page created using Astro.",
+  desc: "Ebrahim Nihal, DevOps engineer. Notes on Linux, AWS and cloud security.",
   title: "nihalebr",
   ogImage: "nihalebr-og.png",
   lightAndDarkMode: true,
@@ -48,7 +48,7 @@ export const SOCIALS: SocialObjects = [
     name: "Mail",
     href: "mailto:mail@nihalebr.dev",
     linkTitle: `Send an email to ${SITE.title}`,
-    active: false,
+    active: true,
   },
   {
     name: "Twitter",
