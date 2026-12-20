@@ -1,0 +1,26 @@
+name: Scheduled rebuild
+
+# Rebuilds the live site every morning so posts with a future pubDatetime
+# appear on their day. Needs a Vercel deploy hook URL saved as the repository
+# secret VERCEL_DEPLOY_HOOK_URL. Without the secret this job does nothing.
+
+on:
+  schedule:
+    - cron: "35 3 * * *" # 09:05 IST
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel production build
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "VERCEL_DEPLOY_HOOK_URL is not set, skipping."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK"

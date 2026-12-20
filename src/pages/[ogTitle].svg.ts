@@ -1,4 +1,5 @@
 import { getCollection } from "astro:content";
+import isPublished from "@utils/isPublished";
 import generateOgImage from "@utils/generateOgImage";
 import type { APIRoute } from "astro";
 
@@ -6,7 +7,7 @@ export const get: APIRoute = async ({ params }) => ({
   body: await generateOgImage(params.ogTitle),
 });
 
-const postImportResult = await getCollection("blog", ({ data }) => !data.draft);
+const postImportResult = await getCollection("blog", isPublished);
 const posts = Object.values(postImportResult);
 
 export function getStaticPaths() {
