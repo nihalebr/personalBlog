@@ -9,7 +9,7 @@ tags:
   - boot
   - security
   - boot-sequence-5-levels
-description: Trust and time: the PSP and Boot Guard, verified versus measured boot, unified kernel images, boot timing and PID 1 in containers. Part 5 of 5.
+description: "Trust and time: the PSP and Boot Guard, verified versus measured boot, unified kernel images, boot timing and PID 1 in containers. Part 5 of 5."
 ---
 
 This is the last level. [Level 4](/posts/boot-sequence-level-4-grad) covered how each handoff works. Here the sequence itself stops being the interesting part, and the conversation turns to who you trust and where the time goes.

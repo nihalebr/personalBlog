@@ -10,7 +10,7 @@ tags:
   - systemd
   - RHEL
   - boot-sequence-5-levels
-description: Why the boot is built the way it is: UEFI phases, PID 1, cpio archives, switch_root, systemd ordering and rd.break. Part 4 of 5.
+description: "Why the boot is built the way it is: UEFI phases, PID 1, cpio archives, switch_root, systemd ordering and rd.break. Part 4 of 5."
 ---
 
 [Level 3](/posts/boot-sequence-level-3-college) named all ten runners. This level is about why each handoff is built the way it is, and how to interrupt it on purpose.

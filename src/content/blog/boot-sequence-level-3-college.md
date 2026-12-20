@@ -9,7 +9,7 @@ tags:
   - boot
   - systemd
   - boot-sequence-5-levels
-description: All ten runners of a Linux boot, from PS_ON# to PAM, with commands to see each one on your own machine. Part 3 of 5.
+description: "All ten runners of a Linux boot, from PS_ON# to PAM, with commands to see each one on your own machine. Part 3 of 5."
 ---
 
 So far the boot has been a relay race ([Level 1](/posts/boot-sequence-level-1-child)) and five steps ([Level 2](/posts/boot-sequence-level-2-teenager)). Now we name every runner on a Linux machine and watch each one work.

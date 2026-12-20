@@ -8,7 +8,7 @@ tags:
   - linux
   - boot
   - boot-sequence-5-levels
-description: A relay race inside your computer: the boot sequence explained to a child, the first of five levels that each go deeper.
+description: "A relay race inside your computer: the boot sequence explained to a child, the first of five levels that each go deeper."
 ---
 
 You press a button, and about ten seconds later you are looking at a login screen. In between, around ten different pieces of hardware and software take turns running your computer. Each one does a small job, hands over to the next, and gets out of the way.

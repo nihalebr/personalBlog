@@ -8,7 +8,7 @@ tags:
   - linux
   - boot
   - boot-sequence-5-levels
-description: Power, firmware, boot loader, kernel and everything else: the boot sequence in five steps, for a teenager. Part 2 of 5.
+description: "Power, firmware, boot loader, kernel and everything else: the boot sequence in five steps, for a teenager. Part 2 of 5."
 ---
 
 In [Level 1](/posts/boot-sequence-level-1-child) the boot sequence was a relay race. Now let's look at what the runners actually are.
