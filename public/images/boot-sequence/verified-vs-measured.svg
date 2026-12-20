@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Verified boot checks signatures; measured boot records hashes into TPM PCRs" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><title>Verified boot checks signatures; measured boot records hashes into TPM PCRs</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b8"/></marker></defs><rect x="0.75" y="0.75" width="958.5" height="418.5" rx="16" fill="#1b2130" stroke="#2f3850" stroke-width="1.5"/><text x="480" y="40" font-size="20" fill="#eaedf3" text-anchor="middle" font-weight="600">Verified boot is a gate. Measured boot is a record.</text>
-<text x="53.0" y="88" font-size="12" fill="#ff6b01" text-anchor="start" font-weight="600">VERIFIED (Secure Boot: db, dbx, MOK)</text>
+<text x="53.0" y="88" font-size="12" fill="#ff6b01" text-anchor="start" font-weight="600">VERIFIED (Boot Guard or PSP, then Secure Boot db, dbx, MOK)</text>
 <text x="53.0" y="268" font-size="12" fill="#4aa3ff" text-anchor="start" font-weight="600">MEASURED (TPM PCRs)</text>
 <rect x="53.0" y="100" width="124" height="70" rx="10" fill="#3ecf8e" fill-opacity="0.14" stroke="#3ecf8e" stroke-width="1.5"/>
 <text x="115.0" y="130.0" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">Firmware</text>
-<text x="115.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">signed ✓</text>
+<text x="115.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">vendor key ✓</text>
 <rect x="53.0" y="280" width="124" height="60" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
 <text x="115.0" y="305.0" font-size="13" fill="#eaedf3" text-anchor="middle" font-weight="600">Firmware</text>
 <text x="115.0" y="325.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">PCR 0</text>
@@ -24,7 +24,7 @@
 <text x="407.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">signed ✓</text>
 <rect x="345.0" y="280" width="124" height="60" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
 <text x="407.0" y="305.0" font-size="13" fill="#eaedf3" text-anchor="middle" font-weight="600">GRUB</text>
-<text x="407.0" y="325.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">PCR 4, 8, 9</text>
+<text x="407.0" y="325.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">PCR 4</text>
 <line x1="471.0" y1="135" x2="489.0" y2="135" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
 <line x1="471.0" y1="310" x2="489.0" y2="310" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
 <line x1="407.0" y1="174" x2="407.0" y2="274" stroke="#2f3850" stroke-width="1.5" stroke-dasharray="3 4"/>
@@ -33,13 +33,13 @@
 <text x="553.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">signed ✓</text>
 <rect x="491.0" y="280" width="124" height="60" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
 <text x="553.0" y="305.0" font-size="13" fill="#eaedf3" text-anchor="middle" font-weight="600">Kernel</text>
-<text x="553.0" y="325.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">PCR 4, 9</text>
+<text x="553.0" y="325.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">PCR 9</text>
 <line x1="617.0" y1="135" x2="635.0" y2="135" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
 <line x1="617.0" y1="310" x2="635.0" y2="310" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
 <line x1="553.0" y1="174" x2="553.0" y2="274" stroke="#2f3850" stroke-width="1.5" stroke-dasharray="3 4"/>
 <rect x="637.0" y="100" width="124" height="70" rx="10" fill="#ff5c5c" fill-opacity="0.14" stroke="#ff5c5c" stroke-width="1.5"/>
 <text x="699.0" y="130.0" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">initramfs</text>
-<text x="699.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">not signed ✕</text>
+<text x="699.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">not signed</text>
 <rect x="637.0" y="280" width="124" height="60" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
 <text x="699.0" y="305.0" font-size="13" fill="#eaedf3" text-anchor="middle" font-weight="600">initramfs</text>
 <text x="699.0" y="325.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">PCR 9</text>
@@ -48,7 +48,7 @@
 <line x1="699.0" y1="174" x2="699.0" y2="274" stroke="#2f3850" stroke-width="1.5" stroke-dasharray="3 4"/>
 <rect x="783.0" y="100" width="124" height="70" rx="10" fill="#ff5c5c" fill-opacity="0.14" stroke="#ff5c5c" stroke-width="1.5"/>
 <text x="845.0" y="130.0" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">cmdline</text>
-<text x="845.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">not signed ✕</text>
+<text x="845.0" y="150.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">not signed</text>
 <rect x="783.0" y="280" width="124" height="60" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
 <text x="845.0" y="305.0" font-size="13" fill="#eaedf3" text-anchor="middle" font-weight="600">cmdline</text>
 <text x="845.0" y="325.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">PCR 8</text>

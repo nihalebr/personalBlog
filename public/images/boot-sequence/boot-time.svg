@@ -23,4 +23,4 @@
 <text x="877.4193548387096" y="123" font-size="13" fill="#11151f" text-anchor="middle" font-weight="700">0.5 s</text>
 <line x1="877.4" y1="148" x2="877.4" y2="182" stroke="#7dd3fc" stroke-width="1.5"/>
 <text x="877.4193548387096" y="196" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400">Greeter</text>
-<text x="480" y="236" font-size="13" fill="#9aa4b8" text-anchor="middle" font-weight="400" font-style="italic">Total 9.3 s. Almost half of it happens before Linux starts.</text></svg>
+<text x="480" y="236" font-size="13" fill="#9aa4b8" text-anchor="middle" font-weight="400" font-style="italic">Total 9.3 s. The firmware alone is almost half of it.</text></svg>
