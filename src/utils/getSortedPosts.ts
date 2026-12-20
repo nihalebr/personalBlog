@@ -1,8 +1,9 @@
 import type { CollectionEntry } from "astro:content";
+import isPublished from "./isPublished";
 
 const getSortedPosts = (posts: CollectionEntry<"blog">[]) =>
   posts
-    .filter(({ data }) => !data.draft)
+    .filter(isPublished)
     .sort(
       (a, b) =>
         Math.floor(new Date(b.data.pubDatetime).getTime() / 1000) -

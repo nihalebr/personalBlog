@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="The initramfs mounts the real root, then switch_root hands PID 1 over to systemd" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><title>The initramfs mounts the real root, then switch_root hands PID 1 over to systemd</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b8"/></marker></defs><rect x="0.75" y="0.75" width="958.5" height="358.5" rx="16" fill="#1b2130" stroke="#2f3850" stroke-width="1.5"/><text x="480" y="40" font-size="20" fill="#eaedf3" text-anchor="middle" font-weight="600">The rented room and the real house</text>
+<rect x="60" y="70" width="360" height="190" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="240" y="100" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">RAM: initramfs (temporary)</text>
+<text x="90" y="135" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› load nvme, ahci drivers</text>
+<text x="90" y="163" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› assemble LVM</text>
+<text x="90" y="191" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› unlock LUKS (your passphrase)</text>
+<text x="90" y="219" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› mount real root at /sysroot</text>
+<rect x="540" y="70" width="360" height="190" rx="10" fill="#3ecf8e" fill-opacity="0.14" stroke="#3ecf8e" stroke-width="1.5"/>
+<text x="720" y="100" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">DISK: the real root filesystem</text>
+<text x="570" y="135" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› /sysroot becomes /</text>
+<text x="570" y="163" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› initramfs memory freed</text>
+<text x="570" y="191" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› /sbin/init is systemd</text>
+<text x="570" y="219" font-size="13" fill="#9aa4b8" text-anchor="start" font-weight="400">› services start toward a target</text>
+<line x1="424" y1="165" x2="536" y2="165" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<text x="480.0" y="157.0" font-size="11" fill="#9aa4b8" text-anchor="middle" font-weight="400">switch_root</text>
+<rect x="180" y="285" width="600" height="46" rx="10" fill="#ff6b01" fill-opacity="0.12" stroke="#ff6b01" stroke-width="1.5"/>
+<text x="480" y="314" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">PID 1 the whole time:  /init  →  exec  →  /sbin/init</text></svg>

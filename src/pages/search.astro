@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import isPublished from "@utils/isPublished";
 import { SITE } from "@config";
 import Layout from "@layouts/Layout.astro";
 import Main from "@layouts/Main.astro";
@@ -8,7 +9,7 @@ import Footer from "@components/Footer.astro";
 import Search from "@components/Search";
 
 // Retrieve all articles
-const posts = await getCollection("blog", ({ data }) => !data.draft);
+const posts = await getCollection("blog", isPublished);
 
 // List of items to search in
 const searchList = posts.map(({ data }) => ({

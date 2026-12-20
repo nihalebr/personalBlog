@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="Five steps from the power button to the login screen" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><title>Five steps from the power button to the login screen</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b8"/></marker></defs><rect x="0.75" y="0.75" width="958.5" height="258.5" rx="16" fill="#1b2130" stroke="#2f3850" stroke-width="1.5"/><text x="480" y="42" font-size="20" fill="#eaedf3" text-anchor="middle" font-weight="600">From button to login, in five steps</text>
+<rect x="31.0" y="80" width="150" height="110" rx="10" fill="#ff6b01" fill-opacity="0.14" stroke="#ff6b01" stroke-width="1.5"/>
+<text x="106.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">Power</text>
+<text x="106.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">doorbell, not</text>
+<text x="106.0" y="158.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">a switch</text>
+<line x1="185.0" y1="135" x2="214.0" y2="135" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="218.0" y="80" width="150" height="110" rx="10" fill="#ffc145" fill-opacity="0.14" stroke="#ffc145" stroke-width="1.5"/>
+<text x="293.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">Firmware</text>
+<text x="293.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">chip on the</text>
+<text x="293.0" y="158.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">motherboard</text>
+<line x1="372.0" y1="135" x2="401.0" y2="135" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="405.0" y="80" width="150" height="110" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
+<text x="480.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">Boot loader</text>
+<text x="480.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">the menu,</text>
+<text x="480.0" y="158.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">GRUB</text>
+<line x1="559.0" y1="135" x2="588.0" y2="135" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="592.0" y="80" width="150" height="110" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="667.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">Kernel</text>
+<text x="667.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">talks to the</text>
+<text x="667.0" y="158.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">hardware</text>
+<line x1="746.0" y1="135" x2="775.0" y2="135" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="779.0" y="80" width="150" height="110" rx="10" fill="#3ecf8e" fill-opacity="0.14" stroke="#3ecf8e" stroke-width="1.5"/>
+<text x="854.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">Everything</text>
+<text x="854.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">networking,</text>
+<text x="854.0" y="158.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">desktop, login</text>
+<text x="480" y="230" font-size="13" fill="#9aa4b8" text-anchor="middle" font-weight="400" font-style="italic">Most of the waiting happens in step 2, before the operating system starts.</text></svg>

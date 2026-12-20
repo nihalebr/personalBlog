@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="systemd starts services in parallel and works through a chain of targets" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><title>systemd starts services in parallel and works through a chain of targets</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b8"/></marker></defs><rect x="0.75" y="0.75" width="958.5" height="318.5" rx="16" fill="#1b2130" stroke="#2f3850" stroke-width="1.5"/><text x="480" y="40" font-size="20" fill="#eaedf3" text-anchor="middle" font-weight="600">systemd: everyone at once, toward one goal</text>
+<rect x="51.0" y="230" width="180" height="50" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
+<text x="141.0" y="260.0" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">sysinit.target</text>
+<line x1="234.0" y1="255" x2="274.0" y2="255" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="277.0" y="230" width="180" height="50" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
+<text x="367.0" y="260.0" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">basic.target</text>
+<line x1="460.0" y1="255" x2="500.0" y2="255" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="503.0" y="230" width="180" height="50" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
+<text x="593.0" y="260.0" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">multi-user.target</text>
+<line x1="686.0" y1="255" x2="726.0" y2="255" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="729.0" y="230" width="180" height="50" rx="10" fill="#3ecf8e" fill-opacity="0.14" stroke="#3ecf8e" stroke-width="1.5"/>
+<text x="819.0" y="260.0" font-size="14" fill="#eaedf3" text-anchor="middle" font-weight="600">graphical.target</text>
+<rect x="60" y="80" width="112" height="40" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="116.0" y="105.0" font-size="11" fill="#eaedf3" text-anchor="middle" font-weight="600">journald</text>
+<line x1="116" y1="122" x2="141.0" y2="226" stroke="#9aa4b8" stroke-width="1.2" stroke-opacity="0.6"/>
+<rect x="184" y="80" width="112" height="40" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="240.0" y="105.0" font-size="11" fill="#eaedf3" text-anchor="middle" font-weight="600">udevd</text>
+<line x1="240" y1="122" x2="141.0" y2="226" stroke="#9aa4b8" stroke-width="1.2" stroke-opacity="0.6"/>
+<rect x="308" y="80" width="112" height="40" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="364.0" y="105.0" font-size="11" fill="#eaedf3" text-anchor="middle" font-weight="600">dbus</text>
+<line x1="364" y1="122" x2="367.0" y2="226" stroke="#9aa4b8" stroke-width="1.2" stroke-opacity="0.6"/>
+<rect x="432" y="80" width="112" height="40" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="488.0" y="105.0" font-size="11" fill="#eaedf3" text-anchor="middle" font-weight="600">sshd</text>
+<line x1="488" y1="122" x2="593.0" y2="226" stroke="#9aa4b8" stroke-width="1.2" stroke-opacity="0.6"/>
+<rect x="556" y="80" width="112" height="40" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="612.0" y="105.0" font-size="11" fill="#eaedf3" text-anchor="middle" font-weight="600">NetworkManager</text>
+<line x1="612" y1="122" x2="593.0" y2="226" stroke="#9aa4b8" stroke-width="1.2" stroke-opacity="0.6"/>
+<rect x="680" y="80" width="112" height="40" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="736.0" y="105.0" font-size="11" fill="#eaedf3" text-anchor="middle" font-weight="600">crond</text>
+<line x1="736" y1="122" x2="593.0" y2="226" stroke="#9aa4b8" stroke-width="1.2" stroke-opacity="0.6"/>
+<rect x="804" y="80" width="112" height="40" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="860.0" y="105.0" font-size="11" fill="#eaedf3" text-anchor="middle" font-weight="600">gdm</text>
+<line x1="860" y1="122" x2="819.0" y2="226" stroke="#9aa4b8" stroke-width="1.2" stroke-opacity="0.6"/>
+<text x="60" y="68" font-size="12" fill="#9aa4b8" text-anchor="start" font-weight="400">services start in parallel</text>
+<text x="480" y="306" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400" font-style="italic">Wants= / Requires= say what starts together. After= / Before= say the order.</text></svg>

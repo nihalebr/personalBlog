@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="Where a 9.3 second boot goes: firmware 4.2 s, loader 1.0 s, kernel 0.8 s, initramfs 0.7 s, systemd 2.1 s, greeter 0.5 s" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><title>Where a 9.3 second boot goes: firmware 4.2 s, loader 1.0 s, kernel 0.8 s, initramfs 0.7 s, systemd 2.1 s, greeter 0.5 s</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b8"/></marker></defs><rect x="0.75" y="0.75" width="958.5" height="258.5" rx="16" fill="#1b2130" stroke="#2f3850" stroke-width="1.5"/><text x="480" y="40" font-size="20" fill="#eaedf3" text-anchor="middle" font-weight="600">Where the seconds go (mid-range laptop, NVMe)</text>
+<rect x="60.0" y="90" width="376.4" height="54" rx="6" fill="#ff6b01" fill-opacity="0.85"/>
+<text x="249.6774193548387" y="123" font-size="13" fill="#11151f" text-anchor="middle" font-weight="700">4.2 s</text>
+<line x1="249.7" y1="148" x2="249.7" y2="158" stroke="#ff6b01" stroke-width="1.5"/>
+<text x="249.6774193548387" y="172" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400">Firmware, POST</text>
+<rect x="439.4" y="90" width="87.3" height="54" rx="6" fill="#ffc145" fill-opacity="0.85"/>
+<text x="484.51612903225805" y="123" font-size="13" fill="#11151f" text-anchor="middle" font-weight="700">1.0 s</text>
+<line x1="484.5" y1="148" x2="484.5" y2="182" stroke="#ffc145" stroke-width="1.5"/>
+<text x="484.51612903225805" y="196" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400">GRUB</text>
+<rect x="529.7" y="90" width="69.3" height="54" rx="6" fill="#b48cff" fill-opacity="0.85"/>
+<text x="565.8064516129032" y="123" font-size="13" fill="#11151f" text-anchor="middle" font-weight="700">0.8 s</text>
+<line x1="565.8" y1="148" x2="565.8" y2="158" stroke="#b48cff" stroke-width="1.5"/>
+<text x="565.8064516129032" y="172" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400">Kernel</text>
+<rect x="601.9" y="90" width="60.2" height="54" rx="6" fill="#4aa3ff" fill-opacity="0.85"/>
+<text x="633.5483870967741" y="123" font-size="13" fill="#11151f" text-anchor="middle" font-weight="700">0.7 s</text>
+<line x1="633.5" y1="148" x2="633.5" y2="182" stroke="#4aa3ff" stroke-width="1.5"/>
+<text x="633.5483870967741" y="196" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400">initramfs</text>
+<rect x="665.2" y="90" width="186.7" height="54" rx="6" fill="#3ecf8e" fill-opacity="0.85"/>
+<text x="760.0" y="123" font-size="13" fill="#11151f" text-anchor="middle" font-weight="700">2.1 s</text>
+<line x1="760.0" y1="148" x2="760.0" y2="158" stroke="#3ecf8e" stroke-width="1.5"/>
+<text x="760.0" y="172" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400">systemd</text>
+<rect x="854.8" y="90" width="42.2" height="54" rx="6" fill="#7dd3fc" fill-opacity="0.85"/>
+<text x="877.4193548387096" y="123" font-size="13" fill="#11151f" text-anchor="middle" font-weight="700">0.5 s</text>
+<line x1="877.4" y1="148" x2="877.4" y2="182" stroke="#7dd3fc" stroke-width="1.5"/>
+<text x="877.4193548387096" y="196" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400">Greeter</text>
+<text x="480" y="236" font-size="13" fill="#9aa4b8" text-anchor="middle" font-weight="400" font-style="italic">Total 9.3 s. Almost half of it happens before Linux starts.</text></svg>
