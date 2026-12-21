@@ -1,12 +1,14 @@
 name: Scheduled rebuild
 
-# Rebuilds the live site every morning so posts with a future pubDatetime
-# appear on their day. Needs a Vercel deploy hook URL saved as the repository
-# secret VERCEL_DEPLOY_HOOK_URL. Without the secret this job does nothing.
+# Rebuilds the live site each hour from 09:05 to 14:05 IST so posts with a
+# future pubDatetime appear on their day. GitHub often starts scheduled runs
+# hours late, so several runs give more chances of an on-time rebuild.
+# Needs a Vercel deploy hook URL saved as the repository secret
+# VERCEL_DEPLOY_HOOK_URL. Without the secret this job does nothing.
 
 on:
   schedule:
-    - cron: "35 3 * * *" # 09:05 IST
+    - cron: "35 3-8 * * *" # hourly, 09:05 to 14:05 IST
   workflow_dispatch:
 
 permissions: {}
