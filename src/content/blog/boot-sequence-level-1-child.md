@@ -18,7 +18,7 @@ I put together a talk on this for the Tirunelveli Tech Community meetup, and thi
 Here is the plan, one level every day or two:
 
 - **Level 1: Child** (you are here)
-- Level 2: Teenager, out Dec 22
+- [Level 2: Teenager](/posts/boot-sequence-level-2-teenager)
 - Level 3: College student, out Dec 24
 - Level 4: Grad student, out Dec 26
 - Level 5: Expert, out Dec 27

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="UEFI boot phases: SEC, PEI, DXE, BDS, then the OS loader calls ExitBootServices" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><title>UEFI boot phases: SEC, PEI, DXE, BDS, then the OS loader calls ExitBootServices</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b8"/></marker></defs><rect x="0.75" y="0.75" width="958.5" height="298.5" rx="16" fill="#1b2130" stroke="#2f3850" stroke-width="1.5"/><text x="480" y="40" font-size="20" fill="#eaedf3" text-anchor="middle" font-weight="600">UEFI has its own boot sequence</text>
+<rect x="38.0" y="80" width="124" height="90" rx="10" fill="#ffc145" fill-opacity="0.14" stroke="#ffc145" stroke-width="1.5"/>
+<text x="100.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">SEC</text>
+<text x="100.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">cache as RAM</text>
+<line x1="165.0" y1="125" x2="187.0" y2="125" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="190.0" y="80" width="124" height="90" rx="10" fill="#ffc145" fill-opacity="0.14" stroke="#ffc145" stroke-width="1.5"/>
+<text x="252.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">PEI</text>
+<text x="252.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">trains DRAM</text>
+<line x1="317.0" y1="125" x2="339.0" y2="125" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="342.0" y="80" width="124" height="90" rx="10" fill="#ffc145" fill-opacity="0.14" stroke="#ffc145" stroke-width="1.5"/>
+<text x="404.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">DXE</text>
+<text x="404.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">loads drivers</text>
+<line x1="469.0" y1="125" x2="491.0" y2="125" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="494.0" y="80" width="124" height="90" rx="10" fill="#ffc145" fill-opacity="0.14" stroke="#ffc145" stroke-width="1.5"/>
+<text x="556.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">BDS</text>
+<text x="556.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">reads BootOrder</text>
+<line x1="621.0" y1="125" x2="643.0" y2="125" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="646.0" y="80" width="124" height="90" rx="10" fill="#4aa3ff" fill-opacity="0.14" stroke="#4aa3ff" stroke-width="1.5"/>
+<text x="708.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">OS loader</text>
+<text x="708.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">shim / GRUB</text>
+<line x1="773.0" y1="125" x2="795.0" y2="125" stroke="#9aa4b8" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="798.0" y="80" width="124" height="90" rx="10" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.5"/>
+<text x="860.0" y="120.0" font-size="15" fill="#eaedf3" text-anchor="middle" font-weight="600">Linux</text>
+<text x="860.0" y="140.0" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">kernel</text>
+<line x1="784.0" y1="66" x2="784.0" y2="200" stroke="#ff5c5c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="784.0" y="222" font-size="13" fill="#ff5c5c" text-anchor="middle" font-weight="600">ExitBootServices()</text>
+<text x="411.0" y="205" font-size="12" fill="#9aa4b8" text-anchor="middle" font-weight="400">firmware owns the hardware</text>
+<text x="868.0" y="205" font-size="12" fill="#eaedf3" text-anchor="middle" font-weight="400"></text>
+<rect x="250" y="240" width="460" height="40" rx="10" fill="#222a3c" fill-opacity="1" stroke="#2f3850" stroke-width="1.5"/>
+<text x="480.0" y="265.0" font-size="13" fill="#eaedf3" text-anchor="middle" font-weight="600">Runtime services stay (efibootmgr uses them)</text></svg>
