@@ -1,6 +1,6 @@
 ---
 author: nihalebr
-pubDatetime: 2026-12-28T09:00:00+05:30
+pubDatetime: 2027-01-01T09:00:00+05:30
 title: "The Y2K38 Bug: One Integer That Ends Time in 2038 ⏳"
 postSlug: y2k38-bug
 featured: false
@@ -28,7 +28,7 @@ You can see it right now:
 
 ```bash
 date +%s
-# 1798428600  (28 Dec 2026, when this post went out)
+# 1798774200  (1 Jan 2027, the day this post went out)
 
 date -u -d @0
 # Thu Jan  1 00:00:00 UTC 1970
@@ -102,7 +102,7 @@ A 64-bit CPU doesn't make every timestamp 64-bit. The 32-bit number survives in 
 2. **On-disk formats.** File systems, archives and database files store timestamps in fixed-width fields. Recompiling the program doesn't widen a field that's already written on a disk.
 3. **Wire protocols.** If a protocol says "seconds, 32 bits", both ends have to agree on a new format before anything changes.
 4. **Devices that never get updates.** Routers, IP cameras, industrial controllers, car electronics and medical devices often run 32-bit ARM or MIPS chips with firmware that will never be rebuilt.
-5. **The future arrives early.** Anything that computes "now plus a long time" crosses 2038 today. A 15-year certificate issued in 2026 expires in 2041. A loan, a licence key or a cache timeout with a far-future expiry can overflow long before 2038 does.
+5. **The future arrives early.** Anything that computes "now plus a long time" crosses 2038 today. A 15-year certificate issued in 2027 expires in 2042. A loan, a licence key or a cache timeout with a far-future expiry can overflow long before 2038 does.
 
 That last point is why Y2K38 has already caused outages.
 
@@ -161,7 +161,7 @@ xfs filesystem being mounted at /data supports timestamps until 2038 (0x7fffffff
 
 ### Embedded and IoT
 
-This is the part with no neat fix. A lot of shipping hardware runs 32-bit Linux or an RTOS with a 32-bit clock, and its firmware was built once and never touched again. Twelve years sounds like a long time, but cars, smart meters, PLCs, building controllers and medical devices are routinely in service for that long or longer. Many of them will never be patched; they'll be replaced, or they'll fail.
+This is the part with no neat fix. A lot of shipping hardware runs 32-bit Linux or an RTOS with a 32-bit clock, and its firmware was built once and never touched again. Eleven years sounds like a long time, but cars, smart meters, PLCs, building controllers and medical devices are routinely in service for that long or longer. Many of them will never be patched; they'll be replaced, or they'll fail.
 
 ## How 64-bit time fixes it
 
