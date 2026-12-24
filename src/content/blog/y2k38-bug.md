@@ -1,7 +1,7 @@
 ---
 author: nihalebr
 pubDatetime: 2026-12-28T09:00:00+05:30
-title: "Y2K38: The One-Line Bug That Ends Time in 2038 ⏳"
+title: "The Y2K38 Bug: One Integer That Ends Time in 2038 ⏳"
 postSlug: y2k38-bug
 featured: false
 tags:
